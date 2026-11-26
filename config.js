@@ -7,6 +7,6 @@ window.SHORELINE = {
 
   // Put image files in an "images" folder, e.g. "images/storefront.jpg"
   photos: {
-    care: "images/folding-on-bed.jpg"          // landscape, about 4:3
+    care: "images/dark_hands.png"          // landscape, about 4:3
   }
 };
